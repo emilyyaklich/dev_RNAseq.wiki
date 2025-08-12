@@ -8,6 +8,6 @@ Below is the workflow for each separate analysis:
 
 Sunflower Differential Gene Expression 
 
-<img width="800" height="748" alt="sunflower_DGE drawio" src="https://github.com/user-attachments/assets/0dce727e-832b-45b8-b9aa-9a3850b2c838" />
+<img width="800" height="748" alt="sunflower_DGE drawio" src="https://github.com/user-attachments/assets/56e6d091-2411-4109-88e1-a48da26e01f2" />
 
 
