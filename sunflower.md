@@ -13,4 +13,5 @@ Below is the workflow for each separate analysis:
 
 # Sunflower WGCNA 
 
-<img width="800" height="748" alt="sunflower_WGCNA drawio" src="https://github.com/user-attachments/assets/6b015f96-207d-437f-a96c-6b9903f3c2ac" />
+<img width="850" height="748" alt="sunflower_WGCNA drawio" src="https://github.com/user-attachments/assets/00de80da-5f41-4a4a-97af-f2a2de914ef8" />
+
